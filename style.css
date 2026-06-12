@@ -1,0 +1,44 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+body {
+  min-width: 414px;
+  max-width: 450px;
+  height: 100vh;
+}
+header {
+  padding: 56.5px 25px 20px 25px;
+}
+h1 {
+  font-size: 20px;
+  font-weight: 400;
+  text-align: center;
+  padding-bottom: 20px;
+}
+form {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: center;
+  background-color: #f2f3f2;
+  padding: 16.18px 0 16.18px 15px;
+  border-radius: 15px;
+}
+input {
+  border: none;
+  outline: none;
+  background-color: #f2f3f2;
+}
+input::placeholder {
+  font-size: 14px;
+  font-weight: 600;
+  color: #7c7c7c;
+}
+.item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding:;
+}
